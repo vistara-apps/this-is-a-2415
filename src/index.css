@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: system-ui, -apple-system, sans-serif;
+    background-color: hsl(210, 20%, 98%);
+    color: hsl(210, 15%, 20%);
+  }
+}
+
+@layer components {
+  .display {
+    @apply text-5xl font-bold;
+  }
+  
+  .heading1 {
+    @apply text-3xl font-semibold;
+  }
+  
+  .heading2 {
+    @apply text-xl font-semibold;
+  }
+  
+  .body {
+    @apply text-base leading-7;
+  }
+  
+  .caption {
+    @apply text-sm text-text-secondary;
+  }
+  
+  .btn-primary {
+    @apply bg-primary text-white px-6 py-3 rounded-lg font-medium hover:bg-primary/90 transition-colors;
+  }
+  
+  .btn-secondary {
+    @apply bg-surface text-text-primary px-6 py-3 rounded-lg font-medium border border-gray-200 hover:bg-gray-50 transition-colors;
+  }
+  
+  .btn-outline {
+    @apply border border-primary text-primary px-6 py-3 rounded-lg font-medium hover:bg-primary/5 transition-colors;
+  }
+  
+  .card {
+    @apply bg-surface rounded-lg p-6 shadow-card;
+  }
+  
+  .card-elevated {
+    @apply bg-surface rounded-lg p-6 shadow-dialog;
+  }
+}
