@@ -7,10 +7,10 @@ export default {
   theme: {
     extend: {
       colors: {
-        background: 'hsl(210, 20%, 98%)',
+        bg: 'hsl(210, 20%, 98%)',
+        surface: 'hsl(0, 0%, 100%)',
         accent: 'hsl(30, 90%, 55%)',
         primary: 'hsl(200, 80%, 50%)',
-        surface: 'hsl(0, 0%, 100%)',
         'text-primary': 'hsl(210, 15%, 20%)',
         'text-secondary': 'hsl(210, 15%, 40%)',
       },
